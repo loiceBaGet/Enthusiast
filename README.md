@@ -1,4 +1,4 @@
-# NicoApiClient
+# UmaUmaCruise
 
 ## 概要
 [ニコニコ動画 『スナップショット検索API v2』](https://site.nicovideo.jp/search-api-docs/snapshot) などの API について、仕様をなるべく意識せずに利用できるクライアントを提供する。
@@ -17,11 +17,11 @@ pip install nicovideo-api-client
 
 ## Code Climate
 
-[![Maintainability](https://api.codeclimate.com/v1/badges/9d090928fdb99bf5fa06/maintainability)](https://codeclimate.com/github/Javakky/NicoApiClient/maintainability)
+[![Maintainability](https://api.codeclimate.com/v1/badges/9d090928fdb99bf5fa06/maintainability)](https://codeclimate.com/github/Javakky/UmaUmaCruise/maintainability)
 
 ### documentation
 
-[NicoApiClient コードドキュメント](https://javakky.github.io/NicoApiClientDocs/)
+[UmaUmaCruise コードドキュメント](https://javakky.github.io/UmaUmaCruiseDocs/)
 
 ## example
 
@@ -36,7 +36,7 @@ json = SnapshotSearchAPIV2() \
     .sort(FieldType.VIEW_COUNTER) \
     .no_filter() \
     .limit(100) \
-    .user_agent("NicoApiClient", "0.5.0") \
+    .user_agent("UmaUmaCruise", "0.5.0") \
     .request() \
     .json()
 ```
